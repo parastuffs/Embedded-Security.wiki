@@ -18,3 +18,8 @@ You can use `avrdude` to do so:
 ```bash
 avrdude -v -patmega328p -carduino -P/dev/ttyACM0 -b115200 -Uflash:w:firmware.elf
 ```
+
+## Planning
+
+
+## Evaluation
