@@ -1,1 +1,2 @@
+- What can you see on the default serial interface?
 - The password is a using ASCII characters taken from the decimal range 33 (!) to 126 (~).
