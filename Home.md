@@ -2,7 +2,7 @@
 
 This is your vault, an Arduino Uno:
 
-<img src="https://github.com/parastuffs/Embedded-Security/blob/main/Images/ARDUINO_UNO_A06-3102750200.png" width="300" />
+<img src="https://github.com/parastuffs/Embedded-Security/blob/main/Images/Arduino.jpg" width="300" />
 
 Inside the vault, there is a secret keyphrase stored.
 When you enter the correct password, a hash of that keyphrase is replied, along with the associated salt.
