@@ -4,8 +4,9 @@ This is your vault, an Arduino Uno:
 
 <img src="https://github.com/parastuffs/Embedded-Security/blob/main/Images/Arduino.jpg" width="300" />
 
-Inside the vault, there is a secret keyphrase stored.
-When you enter the correct password, a hash of that keyphrase is replied, along with the associated salt.
+Inside the vault, there is a **secret keyphrase** stored.
+
+The vault will prompt you to input a password. When correctly entered, a hash of the secret keyphrase is replied, along with the associated salt.
 
 ## Deliverables
 - Hash and salt to prove you managed to enter the vault.
