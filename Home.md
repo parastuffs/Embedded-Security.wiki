@@ -63,16 +63,21 @@ This planning is tentative, meaning it should serve as guidelines to assess your
 ## Evaluation
 50% of the grade is set by the write-up, 50% by a **15 minutes**, **individual** discussion.
 
-**Grid**
-- Write-up
-  - Form, well-written, easy to follow, illustrated.
-  - Reproducible
-  - Attack tree is complete
-  - A vulnerability is correctly identified (we have proofs of its identifications, information leaking prior to the attack that we can exploit).
-  - The Attack is appropriate with regard to the identified vulnerability
-  - The attack is correctly implemented and manages to retrieve the secret
-  - The proposed counter-measure would indeed void the exploit
-  - Complete vulnerability assessment: score, analysis, recommendations
+### Grids
+For each grid, there are three levels: acquired, partially acquired and not acquired. They respectively award 100%, 50% or 0% of the associated criterion.
+Each criterion as an assigned weight within the total grade of the evaluated part (written or oral).
+
+|  | Acquired | Partially acquired | Not acquired | Weight |
+| ---      |    --- | --- | --- | --- |
+| Form | Well-written, easy to follow, illustrated |  | Lack of structure |
+| Reproducible |  |  |  |  |
+| Attack tree is complete |  |  |  |  |
+| A vulnerability is correctly identified (we have proofs of its identifications, information leaking prior to the attack that we can exploit). |  |  |  |  |
+| The Attack is appropriate with regard to the identified vulnerability |  |  |  |  |
+| The attack is correctly implemented and manages to retrieve the secret |  |  |  |  |
+| The proposed counter-measure would indeed void the exploit |  |  |  |  |
+| Complete vulnerability assessment: score, analysis, recommendations |  |  |  |  |
+
 - Discussion
   - Answers are correct
   - Can take a step back regarding their project
