@@ -67,23 +67,27 @@ This planning is tentative, meaning it should serve as guidelines to assess your
 For each grid, there are three levels: acquired, partially acquired and not acquired. They respectively award 100%, 50% or 0% of the associated criterion.
 Each criterion as an assigned weight within the total grade of the evaluated part (written or oral).
 
+#### Write-up
+
 |  | Acquired | Partially acquired | Not acquired | Weight |
 | ---      |    --- | --- | --- | --- |
-| Form | Well-written, easy to follow, illustrated |  | Lack of structure |
-| Reproducible |  |  |  |  |
-| Attack tree is complete |  |  |  |  |
-| A vulnerability is correctly identified (we have proofs of its identifications, information leaking prior to the attack that we can exploit). |  |  |  |  |
-| The Attack is appropriate with regard to the identified vulnerability |  |  |  |  |
-| The attack is correctly implemented and manages to retrieve the secret |  |  |  |  |
-| The proposed counter-measure would indeed void the exploit |  |  |  |  |
-| Complete vulnerability assessment: score, analysis, recommendations |  |  |  |  |
+| Form | Well-written, easy to follow, illustrated |  | Lack of structure | 20 |
+| Reproducible | We can take it as-is and get to the same result | We need to deduce some commands or information by myself | Cryptic | 10 |
+| Attack tree is complete | All are present: attacker, attacks, counter-measures and asset | Some branches are missing | Severely lacking: no counter-measures, no difference between exploration and exploitation, ... | 10 |
+| A vulnerability is correctly identified | We have proofs of its identifications, information leaking prior to the attack that we can exploit | A vulnerability is targetted, but without proper ground | What vulnerability? | 10 |
+| The Attack is appropriate with regard to the identified vulnerability | Correctly aligned | Adjacent; no entirely linked to the vulnerability | Makes no sense | 10 |
+| The attack is correctly implemented and manages to retrieve the secret | Works as intended | Does something, but the secret is not retrieved | Does not work | 20 |
+| The proposed counter-measure would indeed void the exploit | Yes | In some specific context | No | 10 |
+| Complete vulnerability assessment: score, analysis, recommendations | Complete | Partial | Absent or severely lacking | 10 |
 
-- Discussion
-  - Answers are correct
-  - Can take a step back regarding their project
-  - Is at ease with the various topics of the course
 
-**Should have at least the following (15/20) and chosen elements from another list (+5/20)**
+#### Oral discussion
+
+|  | Acquired | Partially acquired | Not acquired | Weight |
+| ---      |    --- | --- | --- | --- |
+| Answers to questions | They are correct are the student can elaborate on the subject | Correct, but that's it | Incorrect | 35 |
+| Course topics | Can navigate between the subjects, make links between the chapters | Knows about the topics individually, but can't see how they are related | What topics? | 25 |
+| Perspective | Can take a step back regarding their project, identify flaws, strong points | Can describe the project | Barely understand what they did | 40 |
 
 - Example of discussion topics:
   - If we wanted to cipher the serial communication, what scheme would you recommand?
