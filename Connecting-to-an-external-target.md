@@ -43,3 +43,29 @@ except IOError:
     target = cw.target(scope)
 cw.program_target(scope, cw.programmers.STM32FProgrammer, "../../firmware/mcu/stm32-gpio-tristate/gpio-tristate-{}.hex".format(PLATFORM))
 ```
+
+## Connect the UART
+The [documentation](https://chipwhisperer.readthedocs.io/en/latest/Capture/20-pin-connector.html) shows us the purpose of each 20 pins available on the Chipwhisperer-Nano. In particular, we need:
+| CW-Nano | Purpose |
+| --- | --- |
+| `2` | GND |
+| `8` | VREF, connected to the target 5V |
+| `10` | RX |
+| `12` | TX |
+
+The following snippet should communicate over UART with your target:
+```python
+import chipwhisperer as cw
+ 
+scope = cw.scope()
+target = cw.target(scope, cw.targets.SimpleSerial2)
+target.baud = 9600
+
+# Use the raw serial object, not SimpleSerial parsing
+print("Boot message:", target.ser.read(50))   # read up to 50 bytes
+ 
+# Send a wrong password
+target.ser.write(b"1234\n")
+print("Response:", target.ser.read(50))
+scope.dis()
+```
