@@ -69,3 +69,13 @@ target.ser.write(b"1234\n")
 print("Response:", target.ser.read(50))
 scope.dis()
 ```
+
+## How to use the glitch
+The transistor used to crowbar VCC to ground already is on the CW-Nano:
+
+![CW-Nano schematic from the official doc: https://chipwhisperer.readthedocs.io/en/latest/Capture/ChipWhisperer-Nano.html](https://raw.githubusercontent.com/parastuffs/Embedded-Security/refs/heads/main/Images/cwnano-schematic-glitch.webp)
+
+The middle pin on the header is *not* the glitch signal, it's supposed to be the voltage we want to short to ground, i.e. our Arduino 5V.
+We can actually see the the glitch pulse on the gate pin of the [DMN3200U-7 transistor](https://www.diodes.com/datasheet/download/DMN3200U.pdf) (the pin marked with a white dot on the silkscreen).
+
+![Oscilloscope capture of a glitch](https://github.com/parastuffs/Embedded-Security/blob/main/Images/DS1Z_cwnano-glitch.png?raw=true)
