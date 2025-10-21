@@ -70,6 +70,8 @@ print("Response:", target.ser.read(50))
 scope.dis()
 ```
 
+Thank you [Bastien Notéris](https://github.com/BNoteris)
+
 ## How to use the glitch
 The transistor used to crowbar VCC to ground already is on the CW-Nano:
 
@@ -79,3 +81,5 @@ The middle pin on the header is *not* the glitch signal, it's supposed to be the
 We can actually see the the glitch pulse on the gate pin of the [DMN3200U-7 transistor](https://www.diodes.com/datasheet/download/DMN3200U.pdf) (the pin marked with a white dot on the silkscreen).
 
 ![Oscilloscope capture of a glitch](https://github.com/parastuffs/Embedded-Security/blob/main/Images/DS1Z_cwnano-glitch.png?raw=true)
+
+Thank you [Nicolas Jurquet](https://github.com/NJurquet)
