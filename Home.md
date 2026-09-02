@@ -85,7 +85,7 @@ Each criterion as an assigned weight within the total grade of the evaluated par
 
 |  | Acquired | Partially acquired | Not acquired | Weight |
 | ---      |    --- | --- | --- | --- |
-| Answers to questions | They are correct are the student can elaborate on the subject | Correct, but that's it | Incorrect | 35 |
+| Answers to questions | They are correct and the student can elaborate on the subject | Correct, but that's it | Incorrect | 35 |
 | Course topics | Can navigate between the subjects, make links between the chapters | Knows about the topics individually, but can't see how they are related | What topics? | 25 |
 | Perspective | Can take a step back regarding their project, identify flaws, strong points | Can describe the project | Barely understand what they did | 40 |
 
