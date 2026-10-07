@@ -110,4 +110,6 @@ Your probe for a power analysis would be on ATmega pin 7.
 
 You would also need a trigger for the chipwhisperer. In the above diagram, it's on ATmega pin 4 because the code behaved so. It might not be the case on your target, use a pin that is relevant 🐧
 
+Also, the serial communication for the password prompt would need to be connected to the chipwhisperer.
+
 
