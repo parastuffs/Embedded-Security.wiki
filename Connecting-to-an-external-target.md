@@ -83,3 +83,31 @@ We can actually see the the glitch pulse on the gate pin of the [DMN3200U-7 tran
 ![Oscilloscope capture of a glitch](https://github.com/parastuffs/Embedded-Security/blob/main/Images/DS1Z_cwnano-glitch.png?raw=true)
 
 Thank you [Nicolas Jurquet](https://github.com/NJurquet)
+
+
+
+## How to prepare an Arduino Target
+Chapter 9 (specifically p. 275) of *Hardware Hacking Handbook* explains it well.
+
+<img width="1127" height="617" alt="Screenshot_20261007_105346" src="https://github.com/user-attachments/assets/7f387740-80b9-4035-abe4-5a8c4704dcfe" />
+
+Dismount the ATmega328p from the Arduino devboard and mount it on a breadboard.
+From the devboard, retrieve the following signals:
+| Function | Devboard | Breadboard | [ATmega328p](https://solderingmind.com/atmega328/) |
+| --- | --- | --- | --- |
+| Reset | Reset | - | Pin 1 |
+| 5V | 5V | Anywhere | Pin 20 |
+| GND | GND | Anywhere | Pin 22 & 8 |
+| Default TX | TX0 | - | Pin 2 |
+| Default RX | RX0 | - | Pin 3 |
+| Crystal | Pin 9 on ATmega header | - | Pin 9 |
+| Crystal | Pin 10 on ATmega header | - | Pin 10 |
+
+Add an RC pi filter with a large 330µF capacitor on one side and 100µF on the other, and a 100Ω resistor in-between.
+Add a 100Ω shunt between the filtered VCC and pin 7 on the ATmega.
+
+Your probe for a power analysis would be on ATmega pin 7.
+
+You would also need a trigger for the chipwhisperer. In the above diagram, it's on ATmega pin 4 because the code behaved so. It might not be the case on your target, use a pin that is relevant 🐧
+
+
