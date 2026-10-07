@@ -23,7 +23,7 @@ Your write-up should have at the very least the following elements:
 
 ## First step
 > [!IMPORTANT]
-> Start by uploading the [firmware](https://github.com/parastuffs/Embedded-Security/blob/main/Project/secure_sketch_v20251001.0.elf) to the Arduino.
+> Start by uploading the [firmware](https://github.com/parastuffs/Embedded-Security/blob/main/Project/secure_sketch_v20251015.2.elf) to the Arduino.
 You can use `avrdude` to do so:
 ```bash
 avrdude -v -patmega328p -carduino -P/dev/ttyACM0 -b115200 -Uflash:w:firmware.elf
