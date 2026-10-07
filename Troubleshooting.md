@@ -11,3 +11,6 @@ target.ser.write(b"coucou\n")
 ret = scope.capture()
 trace = scope.get_last_trace()
 ```
+
+# The logic analyser cannot be open on my Linux
+Install the package `sigrok-firmware-fx2lafw`
