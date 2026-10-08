@@ -1,4 +1,4 @@
 - What can you see on the default serial interface?
-- The password is a using ASCII characters taken from the decimal range 33 (!) to 126 (~).
+- The password is using ASCII characters taken from the decimal range 33 (!) to 126 (~).
 - For the duration of the password verification, the pin `13` is pulled high. It stays low otherwise.
 - The first character of the password is `f`
