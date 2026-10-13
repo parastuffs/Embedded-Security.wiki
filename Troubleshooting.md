@@ -12,5 +12,7 @@ ret = scope.capture()
 trace = scope.get_last_trace()
 ```
 
+Maybe check without `AVCC` (pin 20) connected.
+
 # The logic analyser cannot be open on my Linux
 Install the package `sigrok-firmware-fx2lafw`
