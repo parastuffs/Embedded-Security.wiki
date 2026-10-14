@@ -12,7 +12,10 @@ ret = scope.capture()
 trace = scope.get_last_trace()
 ```
 
-Maybe check without `AVCC` (pin 20) connected.
+Also check if your target actually answers your message with an oscilloscope or logic analyser.
 
 # The logic analyser cannot be open on my Linux
 Install the package `sigrok-firmware-fx2lafw`
+
+# My target never answers my messages
+Don't forget to append a '\n' after your password attempt.
