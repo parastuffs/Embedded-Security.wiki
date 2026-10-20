@@ -14,6 +14,8 @@ trace = scope.get_last_trace()
 
 Also check if your target actually answers your message with an oscilloscope or logic analyser.
 
+Also make sure that you added `scope.default_setup()` before using the trigger.
+
 # The logic analyser cannot be open on my Linux
 Install the package `sigrok-firmware-fx2lafw`
 
