@@ -80,7 +80,9 @@ The transistor used to crowbar VCC to ground already is on the CW-Nano:
 The middle pin on the header is *not* the glitch signal, it's supposed to be the voltage we want to short to ground, i.e. our Arduino 5V.
 We can actually see the the glitch pulse on the gate pin of the [DMN3200U-7 transistor](https://www.diodes.com/datasheet/download/DMN3200U.pdf) (the pin marked with a white dot on the silkscreen).
 
+<!--
 ![Oscilloscope capture of a glitch](https://github.com/parastuffs/Embedded-Security/blob/main/Images/DS1Z_cwnano-glitch.png?raw=true)
+-->
 
 Thank you [Nicolas Jurquet](https://github.com/NJurquet)
 
